@@ -1,0 +1,61 @@
+# Cursor rules (excluded)
+.cursor/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+artifacts/
+cache/
+coverage/
+types/
+deployments/
+fhevmTemp/
+.vercel/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.env
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Package manager locks (keep package-lock.json, ignore others)
+yarn.lock
+pnpm-lock.yaml
+
+# Test coverage
+coverage.json
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+
+# Temporary files
+tmp/
+*.tmp
+*.temp
+
