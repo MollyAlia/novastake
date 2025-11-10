@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #722ed1;
+  --color-secondary: #8b5cf6;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
