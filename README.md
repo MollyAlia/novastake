@@ -97,7 +97,7 @@ npx hardhat deploy --network sepolia --tags NovaStake
 
 - **Smart Contracts**: Solidity 0.8.27, FHEVM v0.9
 - **Frontend**: Next.js 15, React 19, TypeScript
-- **FHEVM SDK**: @zama-fhe/relayer-sdk v0.3.0
+- **FHEVM SDK**: @zama-fhe/relayer-sdk v0.3.0-5
 - **Blockchain**: Ethereum (Sepolia testnet)
 - **Deployment**: Vercel (frontend)
 
